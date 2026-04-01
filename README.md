@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Game-Nindo%20v2.0.0-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Game-Nimpo%20v2.0.0-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Engine-Unreal%20Engine%204.27-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Framework-UE4SS-green?style=for-the-badge" />
 </p>
