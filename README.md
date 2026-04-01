@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Game-Nimpo%20v2.0.0-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Game-Ninpo%20v2.0.0-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Engine-Unreal%20Engine%204.27-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Framework-UE4SS-green?style=for-the-badge" />
 </p>
 
-# Nindo Mod Suite
+# Ninpo Mod Suite
 
-A comprehensive modding framework for **Nindo v2.0.0** that adds persistent character saves, combat mechanics, stat progression, and appearance customization to a Naruto-inspired multiplayer game.
+A comprehensive modding framework for **Ninpo v2.0.0** that adds persistent character saves, combat mechanics, stat progression, and appearance customization to a Naruto-inspired multiplayer game.
 
 ---
 
@@ -16,8 +16,8 @@ Head to the **[Releases](../../releases)** page to download the latest version.
 
 | Package | Description |
 |---------|-------------|
-| `nindo-client-vX.X.X.zip` | **Player install** — drop into your game folder and connect to a modded server |
-| `nindo-server-vX.X.X.zip` | **Server/Host install** — full server setup for hosting a modded listen server |
+| `ninpo-client-vX.X.X.zip` | **Player install** — drop into your game folder and connect to a modded server |
+| `ninpo-server-vX.X.X.zip` | **Server/Host install** — full server setup for hosting a modded listen server |
 
 ---
 
@@ -56,14 +56,14 @@ Head to the **[Releases](../../releases)** page to download the latest version.
 ## Installation
 
 ### Client (Player)
-1. Download `nindo-client-vX.X.X.zip` from [Releases](../../releases)
+1. Download `ninpo-client-vX.X.X.zip` from [Releases](../../releases)
 2. Extract and replace your game folder
 3. Launch the game and connect to the server
 
 ### Server (Host)
-1. Download `nindo-server-vX.X.X.zip` from [Releases](../../releases)
+1. Download `ninpo-server-vX.X.X.zip` from [Releases](../../releases)
 2. Extract to your server game directory
-3. Run `nindo_server.py` (Python 3.x required)
+3. Run `ninpo_server.py` (Python 3.x required)
 4. Launch the game and start a listen server
 
 ---
@@ -73,7 +73,7 @@ Head to the **[Releases](../../releases)** page to download the latest version.
 ```
 Client                              Server
 ------                              ------
-NindoUnifiedSaveMod (Lua)           hostsavemod (Lua)
+NinpoUnifiedSaveMod (Lua)           hostsavemod (Lua)
   Save/load JSON                      Apply saves authoritatively
   Appearance loading                  Clothing MC + skin materials
   Hotbar restore                      Teleport (location restore)
@@ -83,7 +83,7 @@ NindoUnifiedSaveMod (Lua)           hostsavemod (Lua)
 MechanicsPlus (Lua)                 MechanicsPlus (Lua)
   Mastery config writer               Mastery config writer
 
-NindoCppLogic (C++ DLL)             MechanicsPlusCpp (C++ DLL)
+NinpoCppLogic (C++ DLL)             MechanicsPlusCpp (C++ DLL)
   ProcessEvent hook                   ProcessEvent hook
   Hit detection + bleed               Hit detection + bleed
   Regen suppression                   Regen suppression
